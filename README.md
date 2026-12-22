@@ -1,4 +1,4 @@
-## Hi there 👋
+## I'm currently a graduate student pursuing an M.A. in Economics at Vanderbilt University
 
 <!--
 **AlexanderMStar/AlexanderMStar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
